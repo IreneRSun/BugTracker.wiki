@@ -154,3 +154,66 @@ To this end, the database uses data normalization to reduce redundancy and index
 
 ## 2.5 Regulatory and Compliance Needs
 Any user data is used solely for the functionalities described above and will not be disclosed to third-parties.
+
+# 3. External Interface Requirements
+
+## 3.1 User Interfaces
+
+### Content Presentation
+Content is presented using a web application template from ASP.NET.
+
+### Application Navigation
+Navigation bars are present for navigating between pages.
+
+### User Assistance
+Users can find developer contact information on the Contact page of the Bug Tracker website.
+Users can also use the website itself to report bugs by making a bug report on the Bug Tracker project.
+
+## 3.2 Hardware Interfaces
+Supported Device Types
+- Desktop
+- Mobile
+
+Communication Protocols
+- Internet, for browser connection, API calls, and database connection
+
+## 3.3 Software Interfaces
+| Software Used | Usage |
+| --- | --- |
+| MySQL database | Storing user, project, and bug report information |
+| Auth0 API | Authentication and authorization for login and registration |
+| ASP.NET MVC Template | Template for bug tracker program |
+| C# Language | Connecting various other software interfaces and implementing bug tracker functionalities |
+| HTML Language | Creating web pages |
+| CSS | Website design |
+| JavaScript | Controlling logic of web pages |
+| Browser that supports HTML, CSS, and JavaScript | Host bug tracking program |
+
+## 3.4 Communications Interfaces
+N/A
+
+# 4. Non-Functional Requirements
+
+## 4.1 Security
+Sensitive information from sign in is handled by Auth0.
+For more information, refer to the following: https://auth0.com/security.
+Users should not share sensitive information on public forums, such as comment sections under bug reports, as such information will not be protected.
+
+## 4.2 Capacity
+Currently, this product uses a MySQL database for storing data under the assumption of less than 1 million users.
+However, to scale for increasing volume demands, moving to a NoSQL database is recommended.
+
+## 4.3 Compatibility
+Detail the minimum hardware requirements for your software, such as support for operating systems and their versions. 
+
+## 4.4 Reliability and Availability
+Detail how often you expect users to be using your software and what the critical failure time is under normal usage. 
+
+## 4.5 Scalability
+Detail the highest workloads under which your system will still perform as expected. 
+
+## 4.6 Maintainability
+Detail how your application should use continuous integration so you can quickly deploy features and bug fixes. 
+
+## 4.7 Usability
+The bug tracking website and its features is accessible to anyone that creates an account and has access to internet.
