@@ -1,9 +1,9 @@
 # 2023-05-08
 ## Assigned Tasks
+- Main priority for this week will be setting up user login
 - [#17](../issues/17)
 - [#18](../issues/18)
 - [#22](../issues/22)
-- Main priority for this week will be setting up user login
 
 # 2023-05-15
 ## Task Progress
@@ -12,8 +12,8 @@
 - Not able to finish [#18](../issues/18) until database is fully set up
 
 ## Assigned Tasks
+- Main priority for this week will be setting up the database and its integration
 - [#4](../issues/4)
 - [#15](../issues/15)
 - [#16](../issues/16)
 - [#23](../issues/23)
-- Main priority for this week will be setting up the database and its integration
