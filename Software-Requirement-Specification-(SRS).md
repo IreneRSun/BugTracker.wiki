@@ -79,21 +79,22 @@ Tasks(bug reports) are categorized by what project they belong to, so each task 
 ### Project Dashboard Page
 This page displays the project's information, including the project name and developers.
 It also displays the following statistics for the project: the number of bugs fixed, the number of bugs currently being fixed(pending bugs), and the number of new bug reports.
-At the top right, there is a "Report Bug" button.
+At the top right, there is a "Report a Bug" button.
 Clicking on this button displays a pop-up form where the user can fill out the details of the bug they experienced while using this project's software and submit a report.
 If the user is a developer, clicking the "Delete Project" button at the bottom of the page will delete the project from the developer's account.
 If the user is the only developer of the project, clicking on the delete button deletes the entire project.
 Else, the developer is simply removed from the project, though their contributions remain.
 
 ### Bug Report Popup Fields
-Summary: This field is for a summary of the bug. It has a character limit, and is a required field.
-Software Version: This field is for the software version of the project the user was using when they experienced the bug. This is a required field.
-Device: This field is for the device the user experienced the bug on. It is not a required field.
-OS: This field is for the operating system the user experienced the bug on. It is not a required field.
-Expected Result: This field is for what result the user expected the project's software to do. This is a required field that has a word limit.
-Actual Result: This field is for what actually happened. This is a required field that has a word limit.
-Steps to Reproduce Bug: This field is for the steps to reproduce the bug described. This is a required field without a word limit.
-Other Details: This field is for other details that may be relevant to the bug. It does not have a word limit, and is not a required field.
+This is the popup form that shows when the user clicks on the "Report a Bug" button. It has the following input fields:
+Summary: This field is for a summary of the bug. It has a character limit, and is a required field. <br/>
+Software Version: This field is for the software version of the project the user was using when they experienced the bug. This is a required field. <br/>
+Device: This field is for the device the user experienced the bug on. It is not a required field. <br/>
+OS: This field is for the operating system the user experienced the bug on. It is not a required field. <br/>
+Expected Result: This field is for what result the user expected the project's software to do. This is a required field that has a character limit. <br/>
+Actual Result: This field is for what actually happened. This is a required field that has a character limit. <br/>
+Steps to Reproduce Bug: This field is for the steps to reproduce the bug described. This is a required field without a character limit. <br/>
+Other Details: This field is for other details that may be relevant to the bug. It does not have a character limit, and is not a required field. <br/>
 
 ### Project Bug Reports Page
 This page displays all the bug reports of the project.
