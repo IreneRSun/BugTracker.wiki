@@ -86,7 +86,7 @@ If the user is the only developer of the project, clicking on the delete button 
 Else, the developer is simply removed from the project, though their contributions remain.
 
 ### Bug Report Popup Fields
-This is the popup form that shows when the user clicks on the "Report a Bug" button. It has the following input fields:
+This is the popup form that shows when the user clicks on the "Report a Bug" button. It has the following input fields: <br/>
 Summary: This field is for a summary of the bug. It has a character limit, and is a required field. <br/>
 Software Version: This field is for the software version of the project the user was using when they experienced the bug. This is a required field. <br/>
 Device: This field is for the device the user experienced the bug on. It is not a required field. <br/>
