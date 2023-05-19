@@ -61,7 +61,7 @@ It displays the following user statistics: the number of unfinished assigned tas
 Beneath the statistics, projects that the user is a part of are displayed, and clicking on a project directs the user to the corresponding project's dashboard.
 If the user is not part of any projects, then under the projects section is the message "Create a new project or join one".
 The search bar at the top of the page allows user to search for projects.
-To the right of the search bar, there is a "New Project" button, which allows the user to create a new project.
+To the right of the search bar, there is a "New Project" button, which when clicked brings up a form to create a new project.
 
 ### My Profile Page
 This page displays the user's profile information, which includes the user's username, email, and profile photo.
