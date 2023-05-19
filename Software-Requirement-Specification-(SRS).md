@@ -85,7 +85,7 @@ If the user is a developer, clicking the "Delete Project" button at the bottom o
 If the user is the only developer of the project, clicking on the delete button deletes the entire project.
 Else, the developer is simply removed from the project, though their contributions remain.
 
-### Bug Report Popup Fields
+### Bug Report Modal Dialog Fields
 This is the popup form that shows when the user clicks on the "Report a Bug" button. It has the following input fields: <br/>
 Summary: This field is for a summary of the bug. It has a character limit, and is a required field. <br/>
 Software Version: This field is for the software version of the project the user was using when they experienced the bug. This is a required field. <br/>
