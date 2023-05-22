@@ -24,8 +24,6 @@
 - [#16](../issues/16) still in progress, still need to implement the search bar for searching for users.
 
 ## Assigned Tasks
-- [#1](../issues/1)
-- [#2](../issues/2)
-- [#3](../issues/3)
+- [#8](../issues/8)
 - [#16](../issues/16)
 - [#19](../issues/19)
