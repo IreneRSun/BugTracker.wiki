@@ -26,8 +26,6 @@
 ## Assigned Tasks
 - [#1](../issues/1)
 - [#2](../issues/2)
-- [#11](../issues/11)
-- [#12](../issues/12)
-- [#13](../issues/13)
+- [#3](../issues/3)
 - [#16](../issues/16)
 
