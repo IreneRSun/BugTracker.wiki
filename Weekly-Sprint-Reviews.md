@@ -17,3 +17,17 @@
 - [#15](../issues/15)
 - [#16](../issues/16)
 - [#23](../issues/23)
+
+# 2023-05-22
+## Task Progress
+- [#4](../issues/4), [#15](../issues/15), [#23](../issues/23) have been completed.
+- [#16](../issues/16) still in progress, still need to implement the search bar for searching for users.
+
+## Assigned Tasks
+- [#1](../issues/1)
+- [#2](../issues/2)
+- [#11](../issues/11)
+- [#12](../issues/12)
+- [#13](../issues/13)
+- [#16](../issues/16)
+
