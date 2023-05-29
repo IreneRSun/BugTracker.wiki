@@ -27,3 +27,15 @@
 - [#8](../issues/8)
 - [#16](../issues/16)
 - [#19](../issues/19)
+
+# 2023-05-29
+## Task Progress
+- [#8](../issues/8), [#16](../issues/16), [#19](../issues/19) have been completed.
+
+## Assigned Tasks
+- [#1](../issues/1)
+- [#2](../issues/2)
+- [#3](../issues/3)
+- [#11](../issues/11)
+- [#12](../issues/12)
+- [#13](../issues/13)
