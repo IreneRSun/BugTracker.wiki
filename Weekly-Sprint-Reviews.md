@@ -33,6 +33,7 @@
 - [#8](../issues/8), [#16](../issues/16), [#19](../issues/19) have been completed.
 
 ## Assigned Tasks
+- Main priority this week will be implementing bug reporting and displaying bug reports.
 - [#1](../issues/1)
 - [#2](../issues/2)
 - [#3](../issues/3)
