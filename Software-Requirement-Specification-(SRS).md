@@ -85,12 +85,12 @@ If the user is a developer, clicking the "Delete Project" button at the bottom o
 If the user is the only developer of the project, clicking on the delete button deletes the entire project.
 Else, the developer is simply removed from the project, though their contributions remain.
 
-### Bug Report Modal Dialog Fields
-This is the popup form that shows when the user clicks on the "Report a Bug" button. It has the following input fields: <br/>
+### Bug Report Dialog Fields
+The popup form that shows when the user clicks on the "Report a Bug" button has the following input fields: <br/>
 Summary: This field is for a summary of the bug. It has a character limit, and is a required field. <br/>
 Software Version: This field is for the software version of the project the user was using when they experienced the bug. This is a required field. <br/>
 Device: This field is for the device the user experienced the bug on. It is not a required field. <br/>
-OS: This field is for the operating system the user experienced the bug on. It is not a required field. <br/>
+OS: This field is for the operating system the user experienced the bug on. This is a required field. <br/>
 Expected Result: This field is for what result the user expected the project's software to do. This is a required field that has a character limit. <br/>
 Actual Result: This field is for what actually happened. This is a required field that has a character limit. <br/>
 Steps to Reproduce Bug: This field is for the steps to reproduce the bug described. This is a required field without a character limit. <br/>
