@@ -40,3 +40,14 @@
 - [#11](../issues/11)
 - [#12](../issues/12)
 - [#13](../issues/13)
+
+# 2023-06-05
+## Task Progress
+- [#1](../issues/1), [#3](../issues/3) have been completed.
+- [#13](../issues/13) and [#14](../issues/14) have been closed (see the issues for details)
+
+## Assigned Tasks
+- Main priority this week will be finishing the following issues and website styling if there is time.
+- [#2](../issues/2)
+- [#11](../issues/11)
+- [#12](../issues/12)
