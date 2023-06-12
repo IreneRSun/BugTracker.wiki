@@ -51,3 +51,12 @@
 - [#2](../issues/2)
 - [#11](../issues/11)
 - [#12](../issues/12)
+
+# 2023-06-12
+## Task Progress
+- [#2](../issues/2), [#11](../issues/11), [#12](../issues/12) have been completed.
+
+## Assigned Tasks
+- [#5](../issues/5)
+- [#9](../issues/9)
+- [#10](../issues/10)
