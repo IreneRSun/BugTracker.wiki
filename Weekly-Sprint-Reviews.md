@@ -60,3 +60,11 @@
 - [#5](../issues/5)
 - [#9](../issues/9)
 - [#10](../issues/10)
+
+# 2023-06-12
+## Task Progress
+- [#5](../issues/5), [#9](../issues/9), [#10](../issues/10) have been completed.
+
+## Assigned Tasks
+- Main focus this week is on implementing the comment section of bug reports
+- [#6](../issues/6)
