@@ -68,3 +68,13 @@
 ## Assigned Tasks
 - Main focus this week is on implementing the comment section of bug reports
 - [#6](../issues/6)
+
+# 2023-06-26
+## Task Progress
+- [#6](../issues/6) has been completed.
+
+## Assigned Tasks
+- Main focus this week is on updating database schema and implementing the upvote functionality.
+- [#7](../issues/7)
+- [#20](../issues/20)
+- [#24](../issues/24)
