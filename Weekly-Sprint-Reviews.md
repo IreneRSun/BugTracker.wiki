@@ -78,3 +78,11 @@
 - [#7](../issues/7)
 - [#20](../issues/20)
 - [#24](../issues/24)
+
+# 2023-06-26
+## Task Progress
+- [#7](../issues/7), [#20](../issues/20), [#24](../issues/24) has been completed.
+
+## Assigned Tasks
+- Address comments on [#8](../issues/8)
+- Work on styling the account pages.
