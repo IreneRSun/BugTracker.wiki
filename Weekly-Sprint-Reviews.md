@@ -79,10 +79,20 @@
 - [#20](../issues/20)
 - [#24](../issues/24)
 
-# 2023-06-26
+# 2023-07-03
 ## Task Progress
 - [#7](../issues/7), [#20](../issues/20), [#24](../issues/24) has been completed.
 
 ## Assigned Tasks
 - Address comments on [#8](../issues/8)
 - Work on styling the account pages.
+
+# 2023-07-10
+## Task Progress
+- Comments on [#8](../issues/8) were addressed.
+- Completed some basic styling of account pages and navbar.
+
+## Assigned Tasks
+- Continue to work on styling the account pages.
+- Start working on the home pages.
+- [#25](../issues/25)
