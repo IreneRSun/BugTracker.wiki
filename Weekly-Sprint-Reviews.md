@@ -96,3 +96,14 @@
 - Continue to work on styling the account pages.
 - Start working on the home pages.
 - [#25](../issues/25)
+
+# 2023-07-17
+## Task Progress
+- Worked on the dashboard and profile pages for other users, only need to add links to user icons to complete [#25](../issues/25).
+- Refactored account-related controllers for better readability and to reduce redundancy.
+- Added some styling to account pages.
+- Started to work on home pages.
+
+## Assigned Tasks
+- Continue to work on [#25](../issues/25).
+- Continue working on the home pages and styling the account pages.
