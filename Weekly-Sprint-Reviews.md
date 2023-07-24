@@ -115,6 +115,6 @@
 
 ## Assigned Tasks
 - [#27](../issues/27).
-- [#26](../issues/26) (update the SRS)
+- [#26](../issues/26) (update the SRS).
 - Continue working on styling the home pages and account pages.
 - Start doing some more extensive testing with multiple user accounts.
