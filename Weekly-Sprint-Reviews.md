@@ -118,3 +118,13 @@
 - [#26](../issues/26) (update the SRS).
 - Continue working on styling the home pages and account pages.
 - Start doing some more extensive testing with multiple user accounts.
+
+# 2023-07-31
+## Task Progress
+- [#27](../issues/27).
+
+## Assigned Tasks
+- [#26](../issues/26) (update the SRS).
+- Continue working on styling the home pages and account pages.
+- Fill in the missing content of home pages.
+- Implement a loading screen.
