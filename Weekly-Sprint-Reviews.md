@@ -128,3 +128,13 @@
 - Continue working on styling the home pages and account pages.
 - Fill in the missing content of home pages.
 - Implement a loading screen.
+
+# 2023-08-07
+## Task Progress
+- Implemented a loading screen
+- Finished styling account and home pages.
+
+## Assigned Tasks
+- [#26](../issues/26) (update the SRS).
+- Fill in the missing content of home pages.
+- Add demo to README
