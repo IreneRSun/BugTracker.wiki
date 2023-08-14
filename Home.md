@@ -18,12 +18,15 @@ https://github.com/IreneRSun/BugTracker/assets/93227340/683e1cce-9209-4ab1-8423-
 ### Bug Reports
 
 ### User Projects
+Project Creation
 
 ### Profiles
 
+https://github.com/IreneRSun/BugTracker/assets/93227340/7c6dc8cc-e61a-4737-ac53-d15c40f74a35
+
 ### Tasks
 
-## Accreditions
+## Accreditations
 The images used for the profile avatars in the demo video are listed below. They are all marked with the Public Domain Mark 1.0. To view their terms of use, see [this link](https://creativecommons.org/publicdomain/mark/1.0/?ref=openverse). <br/>
 
 - "[Stratford Ontario ~ Canada ~ Bird & Flowers ~ Shakespearean Garden Botanical ~ Heritage](https://www.flickr.com/photos/7156765@N05/51566225906)" by [Onasill - Bill Badzo - 149 Million Views - Thank Y](https://www.flickr.com/photos/7156765@N05) <br/>
