@@ -3,8 +3,17 @@
 ## BugTracker Demo
 
 ### Home
+Home Pages
+
+https://github.com/IreneRSun/BugTracker/assets/93227340/6e9d589a-413b-4975-9c21-df17c6b9a5bf
+
+Light and Dark Mode Toggle
+
+https://github.com/IreneRSun/BugTracker/assets/93227340/392389fc-95d9-43ad-bf74-44fda7aaad2f
 
 ### User Login
+
+https://github.com/IreneRSun/BugTracker/assets/93227340/683e1cce-9209-4ab1-8423-eae085038bd8
 
 ### Reporting a Bug
 
