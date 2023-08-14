@@ -16,6 +16,10 @@ https://github.com/IreneRSun/BugTracker/assets/93227340/392389fc-95d9-43ad-bf74-
 https://github.com/IreneRSun/BugTracker/assets/93227340/683e1cce-9209-4ab1-8423-eae085038bd8
 
 ### Bug Reports
+Reporting a Bug
+
+https://github.com/IreneRSun/BugTracker/assets/93227340/7cd479da-7b3f-4e1d-b90e-51fecb72b9d4
+
 
 ### User Projects
 Project Creation
