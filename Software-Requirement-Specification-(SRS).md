@@ -218,3 +218,13 @@ Detail how your application should use continuous integration so you can quickly
 
 ## 4.7 Usability
 The bug tracking website and its features is accessible to anyone that creates an account and has access to internet.
+
+# 5. Accreditations
+The following cited resources were referenced for the making of this document.  
+
+- Name: How to write a software requirement document (with template)  
+Author: Team Asana  
+Source: https://asana.com/resources/software-requirement-document-template  
+
+- Name: A Guide to the Entity Relationship Diagram (ERD)  
+Source: https://www.databasestar.com/entity-relationship-diagram/  
