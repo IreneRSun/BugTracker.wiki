@@ -32,6 +32,10 @@ https://github.com/IreneRSun/BugTracker/assets/93227340/a5947405-f019-45fb-b9d3-
 
 https://github.com/IreneRSun/BugTracker/assets/93227340/963724e3-14c5-43b8-bd0f-3cd7ecb3ae43
 
+#### Bug Report Status Update Demo
+
+https://github.com/IreneRSun/BugTracker/assets/93227340/a9223f1a-c543-4ab9-b623-6ded30060f03
+
 #### Bug Report Comment Demo
 
 https://github.com/IreneRSun/BugTracker/assets/93227340/5d6d5b4c-641f-426b-bb2d-f166036f295a
