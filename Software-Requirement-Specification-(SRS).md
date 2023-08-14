@@ -19,10 +19,6 @@ which is particularly useful in teams as coordination is vital to develop a qual
 For software developers, particularly teams of developers, this program is intended for tracking bugs and project targets when developing software.
 While for regular users, this program is designed for reporting bugs they have experienced while using software.
 
-## 1.5 Definitions and Acronyms
-The following definitions and acronyms are used in this document:
-N/A
-
 # 2. Functional Requirements
 
 ## 2.1 Details of Operations for Each Page
@@ -32,24 +28,24 @@ This navigation bar is located at the top of all pages where the user is not sig
 It provides navigation to the following pages: Home, About, Privacy, Contact, and Login.
 
 ### Home Page
-This it the first page the user sees when opening the web application and it welcomes the user.
+This it the first page the user sees when opening the web application and it welcomes the user and introduces the Bug Tracker to users.
 
 ### About Page
-The about page details what the bug tracker does and its benefits.
+The About page further provides project details.
 
 ### Privacy Page
-The privacy page details how user data is handled and its security.
+The Privacy page details how user data is handled and its security.
 
 ### Contact Page
 The contact page contains the contact information of the project developer(s), so users can contact them should any questions or issues arise.
 
 ### Login Page
-The login page integrates the Auth0 API, which boasts multi-factor identification and anomaly detection, for authentication and authorization.
-The user can login with their unique username and password, their Google account, or their GitHub account.
+The login page integrates the Auth0 API, which boasts suspicious IP throttling and brute-force protection, for authentication and authorization.
+The user can login with their unique username and password, their Google account.
 If the user does not have a registered account, the user can select to sign up.
 
 ### Signed Out Page
-After the user signs out of their account, they are directed to this page, which displays a message confirming their sign out.
+After the user signs out of or deletes their account, they are directed to this page, which displays a message confirming their sign out or account deletion.
 
 ### Navigation Bar (When Signed In)
 This navigation bar is located at the top of every page while the user is signed in.
