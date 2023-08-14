@@ -20,9 +20,9 @@ https://github.com/IreneRSun/BugTracker/assets/93227340/683e1cce-9209-4ab1-8423-
 ### User Projects
 Project Creation
 
-### Profiles
-
 https://github.com/IreneRSun/BugTracker/assets/93227340/7c6dc8cc-e61a-4737-ac53-d15c40f74a35
+
+### Profiles
 
 ### Tasks
 
