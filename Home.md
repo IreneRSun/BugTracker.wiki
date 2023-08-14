@@ -3,11 +3,11 @@
 ## BugTracker Demo
 
 ### Home
-Home Pages
+#### Home Pages
 
 https://github.com/IreneRSun/BugTracker/assets/93227340/6e9d589a-413b-4975-9c21-df17c6b9a5bf
 
-Light and Dark Mode Toggle
+#### Light and Dark Mode Toggle
 
 https://github.com/IreneRSun/BugTracker/assets/93227340/392389fc-95d9-43ad-bf74-44fda7aaad2f
 
@@ -16,20 +16,24 @@ https://github.com/IreneRSun/BugTracker/assets/93227340/392389fc-95d9-43ad-bf74-
 https://github.com/IreneRSun/BugTracker/assets/93227340/683e1cce-9209-4ab1-8423-eae085038bd8
 
 ### Bug Reports
-Reporting a Bug
+#### Reporting a Bug
 
 https://github.com/IreneRSun/BugTracker/assets/93227340/7cd479da-7b3f-4e1d-b90e-51fecb72b9d4
 
+#### Project Bug Reports & Sorting
+
+https://github.com/IreneRSun/BugTracker/assets/93227340/8c67773b-566b-4bcb-afb6-2799f0565f01
+
 ### User Projects
-Project Creation
+#### Project Creation
 
 https://github.com/IreneRSun/BugTracker/assets/93227340/7c6dc8cc-e61a-4737-ac53-d15c40f74a35
 
-Adding a Developer To a Project
+#### Adding a Developer To a Project
 
 https://github.com/IreneRSun/BugTracker/assets/93227340/020a46b8-1d24-4ea7-b0c4-dfff3cdb4475
 
-Project Deletion
+#### Project Deletion
 
 https://github.com/IreneRSun/BugTracker/assets/93227340/3c904091-830f-4de6-b549-cf16d3656730
 
