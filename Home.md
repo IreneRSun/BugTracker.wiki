@@ -53,6 +53,10 @@ https://github.com/IreneRSun/BugTracker/assets/93227340/020a46b8-1d24-4ea7-b0c4-
 
 https://github.com/IreneRSun/BugTracker/assets/93227340/3c904091-830f-4de6-b549-cf16d3656730
 
+#### Project Search
+
+https://github.com/IreneRSun/BugTracker/assets/93227340/981afb7e-64e1-4d62-95bd-fc4b9480b8c2
+
 ### Profiles
 
 ### Tasks
