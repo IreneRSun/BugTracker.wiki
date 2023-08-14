@@ -66,6 +66,10 @@ https://github.com/IreneRSun/BugTracker/assets/93227340/d3cc43c0-5220-4c38-a340-
 
 https://github.com/IreneRSun/BugTracker/assets/93227340/cd8226aa-250d-4eb5-ac31-e8d13bdba65a
 
+#### Account Deletion
+
+https://github.com/IreneRSun/BugTracker/assets/93227340/1528b784-d63d-435a-82d8-ad28d3f6bdc3
+
 ### Tasks
 
 ## Accreditations
