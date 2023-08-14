@@ -137,4 +137,4 @@
 ## Assigned Tasks
 - [#26](../issues/26) (update the SRS).
 - Fill in the missing content of home pages.
-- Add demo to README
+- Add demo to <del>README</del> Wiki
