@@ -64,13 +64,20 @@ https://github.com/IreneRSun/BugTracker/assets/93227340/d3cc43c0-5220-4c38-a340-
 
 #### Updating Personal Profile
 
-https://github.com/IreneRSun/BugTracker/assets/93227340/cd8226aa-250d-4eb5-ac31-e8d13bdba65a
+https://github.com/IreneRSun/BugTracker/assets/93227340/ffe2a0be-fbca-4e06-9efa-d11ffd416841
 
 #### Account Deletion
 
 https://github.com/IreneRSun/BugTracker/assets/93227340/1528b784-d63d-435a-82d8-ad28d3f6bdc3
 
 ### Tasks
+#### Task Assignment
+
+https://github.com/IreneRSun/BugTracker/assets/93227340/41f3e8da-2dd4-4239-945b-382807cc0059
+
+#### User Tasks
+
+https://github.com/IreneRSun/BugTracker/assets/93227340/83d7b8be-0238-4c6a-b73e-6e773b9b4f40
 
 ## Accreditations
 The images used for the profile avatars in the demo video are listed below. They are all marked with the Public Domain Mark 1.0. To view their terms of use, see [this link](https://creativecommons.org/publicdomain/mark/1.0/?ref=openverse). <br/>
