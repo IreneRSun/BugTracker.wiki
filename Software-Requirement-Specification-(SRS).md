@@ -105,17 +105,19 @@ With regards to the status of a bug, the default status is "NEW" after it's been
 Developers can also assign developers to work on the bug by searching for developers and selecting the developer they want to assign.
 To un-assign developers, developers can click on the remove icon beside the corresponding developer under "Assignees".
 Meanwhile, for all users, an upvote button is available for users to encourage the developers to address the issue outlined in the report.
-Finally, underneath all the bug report information is the comment section for the bug report, where users can comment on and provide feedback on bugs.
+And finally, underneath all the bug report information is the comment section for the bug report, where users can comment on and provide feedback on bugs.
 
 ## 2.2 User Classes
 Users who visit the bug tracker website are able to check out the bug tracker's information and register an account with the site.
 Users who have an account have the following functionalities:
 - Search for a project
 - View project dashboard
+- Create a project (this makes them a developer for said project)
 - Make a bug report on a project
 - See bug reports made on a project
+- Upvote bug reports
 - Make comments on bug reports
-- Update profile information
+- Update their profile information
 - Delete account
 Meanwhile, developers, who are users that are part of a project, in addition to the above functionalities, have the following functionalities for projects they are part of:
 - Assign and un-assign developers to work on bugs
@@ -127,25 +129,18 @@ User account data is handled by the Auth0 service, while other data is stored in
 ![Bug Tracker ER model](https://github.com/IreneRSun/BugTracker/assets/93227340/9a5653b2-5e69-4ead-91fc-de5b0539959e)
 
 ## 2.4 Performance Requirements
-This project assumes a medium sized database.
-Under a good internet connection, the following conditions should be met:
-- Searching for a project should take less than 1 seconds
-- Project dashboard information should take less than 3 seconds to show up
-- Bug reports of a project should take less than 3 seconds to display
-- Sorting bug reports should take less than 3 seconds
-- Adding a bug report to the database should take less than 5 seconds
-- Making a comment on a bug report should take less than 3 seconds
-- Updating profile information should take less than 1 second
-- Deleting you account should take take less than 1 second
-- Assigning and un-assigning developers should take less than 1 second
-- Assigning a priority level, severity level, or status to a bug should take less than 1 second
-- Removing a user from a project should take less than 1 second
-To this end, the database uses data normalization to reduce redundancy and indexing to reduce search time.
+The free plan of the Auth0 service only offers storage for 7000 users, so this project assumes that there will be no more than 7000 users using the app.
+Assuming good internet connection, any action that requires database updates should not take more than 5 seconds. 
+As there are only 7000 users, MySQL should not have major performance issues so data normalization to reduce redundancy is sufficient.
 
 ## 2.5 Regulatory and Compliance Needs
-Any user data is used solely for the functionalities described above and will not be disclosed to third-parties.
+Any user data is used solely for the functionalities described above and will not be disclosed to third-parties beyond necessity. 
+Auth0 stores your email and profile data for authorization and authentication, as well as your log data to ensure application functionality, which Bug Tracker admins can access through Bug Tracker's Auth0 dashboard.
+Otherwise, within the web application, other users can see the information available on your Bug Tracker profile page.
+We are not responsible for inappropriate usernames or profile photos and any consequences they may incur.
 
 # 3. External Interface Requirements
+
 
 ## 3.1 User Interfaces
 
