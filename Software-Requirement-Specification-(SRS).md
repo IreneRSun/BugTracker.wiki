@@ -53,11 +53,10 @@ It provides navigation to the following pages: My Dashboard, My Profile, My Task
 
 ### My Dashboard Page
 The first page the user sees after login welcomes the user, displaying the user's profile photo and username.
-It displays the following user statistics: the number of unfinished assigned tasks, the number of assigned tasks the user has finished, and the user's status.
-Beneath the statistics, projects that the user is a part of are displayed, and clicking on a project directs the user to the corresponding project's dashboard.
-If the user is not part of any projects, then under the projects section is the message "Create a new project or join one".
+Beneath the welcome message, projects that the user is a part of are displayed, and clicking on a project directs the user to the corresponding project's dashboard.
+If the user is not part of any projects, then under the projects section is the message "No projects available. Join a project or create one.".
 The search bar at the top of the page allows user to search for projects.
-To the right of the search bar, there is a "New Project" button, which when clicked brings up a form to create a new project.
+To the left of the search bar, there is a "Create Project" button, which when clicked brings up a form to create a new project.
 
 ### My Profile Page
 This page displays the user's profile information, which includes the user's username, email, and profile photo.
@@ -67,51 +66,45 @@ After editing your profile information, clicking the "Save" button changes your 
 There is also a "Delete Account" button, which when clicked on asks you to confirm the deletion before deleting your account.
 
 ### My Tasks
-This page displays all the issues(bug reports) assigned to the user.
-This page has two tabs, one for unfinished issues, and one for finished issues.
-For both tabs, if there are no issues under the category, the page displays a message saying: "No assigned tasks found. Create a new project and/or assign yourself some issues."
-Tasks(bug reports) are categorized by what project they belong to, so each task is under the section title of their respective project.
+This page displays all the unfinished bug reports assigned to the user.
+If there are no issues available, the page displays a message saying: "No tasks available. Join a project and assign yourself to one."
 
 ### Project Dashboard Page
 This page displays the project's information, including the project name and developers.
 It also displays the following statistics for the project: the number of bugs fixed, the number of bugs currently being fixed(pending bugs), and the number of new bug reports.
-At the top right, there is a "Report a Bug" button.
+On this page, there is a "Report a Bug" button.
 Clicking on this button displays a pop-up form where the user can fill out the details of the bug they experienced while using this project's software and submit a report.
+To see the project's bug reports, click on "See Bug Reports" to be directed to the project's bug reports page.
 If the user is a developer, clicking the "Delete Project" button at the bottom of the page will delete the project from the developer's account.
 If the user is the only developer of the project, clicking on the delete button deletes the entire project.
 Else, the developer is simply removed from the project, though their contributions remain.
 
 ### Bug Report Dialog Fields
-The popup form that shows when the user clicks on the "Report a Bug" button has the following input fields: <br/>
-Summary: This field is for a summary of the bug. It has a character limit, and is a required field. <br/>
-Software Version: This field is for the software version of the project the user was using when they experienced the bug. This is a required field. <br/>
-Device: This field is for the device the user experienced the bug on. It is not a required field. <br/>
-OS: This field is for the operating system the user experienced the bug on. This is a required field. <br/>
-Expected Result: This field is for what result the user expected the project's software to do. This is a required field that has a character limit. <br/>
-Actual Result: This field is for what actually happened. This is a required field that has a character limit. <br/>
-Steps to Reproduce Bug: This field is for the steps to reproduce the bug described. This is a required field without a character limit. <br/>
-Other Details: This field is for other details that may be relevant to the bug. It does not have a character limit, and is not a required field. <br/>
+The popup form that shows when the user clicks on the "Report a Bug" button has the following input fields:  
+Summary: This field is for a summary of the bug. This is a required field.  
+Software Version: This field is for the software version of the project the user was using when they experienced the bug. This is a required field.  
+Device: This field is for the device the user experienced the bug on. It is not a required field.  
+OS: This field is for the operating system the user experienced the bug on. This is a required field.  
+Details: This field is for details that about the bug. This is a required field.  
 
 ### Project Bug Reports Page
 This page displays all the bug reports of the project.
-At the top right, there are two dropdown lists, one to choose the sort type and one to choose the sort order.
-There are two sort types to choose from: sorting by date or sorting by priority or sorting by severity.
-And there are two sort orders as well: descending and ascending order.
+At the top right, there are three dropdown lists, one to choose the filter type, one to choose the sort type and one to choose the sort order.
+You can filter reports by their progress status.
+And there are four sort types to choose from: sorting by date, priority, severity, or the number of upvotes; you can choose whether to sort them in ascending or descending order.
 By default, bugs are sorted by date in descending order(most recent first).
-Bug reports are categorized by their status, so each task is under the section title of their respective status.
-Clicking on a bug report directs the user the bug report.
+Clicking on a bug report directs the user to the bug report.
 
 ### Bug Report Page
 This page displays the report given of a bug, as well as other information corresponding to the bug.
-The other information includes the date the bug report was given, who reported it, who the bug is assigned to, 
-Developers of the project can assign a severity, priority, status, and developers to the bug.
-If the severity and priority of a bug is unassigned, then they are displayed with "Unassigned" until a developer assigns a severity or priority, respectively.
-For priority, there are three options: low, medium, and high.
-For severity, there are five: 1, 2, 3, 4, 5, where 1 is the lowest severity and 5 is the highest.
-With regards to the status of a bug, the default status is "NEW" for the first week after it's been reported, unless a developer updates it.
-After a week, the status changes to "Open".
-Developers can also assign developers to work on the bug by clicking on the assign button beside "Assigned Developers" and selecting the developer they want to assign.
-To un-assign developers, developers can click on the developer under "Assigned Developers" that they want to unassign from the bug and click on the remove button.
+The other information includes the date the bug report was given, who the bug is assigned to, the bug's statuses, and such.
+Developers of the project can assign a severity, a priority, a status, a help wanted tag, and developers to the bug.
+If the severity and priority of a bug is unassigned, then they are displayed as "None" or a blank select until a developer assigns a severity or priority, respectively.
+For priority and severity, there are three options: low, medium, and high.
+With regards to the status of a bug, the default status is "NEW" after it's been reported, unless a developer updates it.
+Developers can also assign developers to work on the bug by searching for developers and selecting the developer they want to assign.
+To un-assign developers, developers can click on the remove icon beside the corresponding developer under "Assignees".
+Meanwhile, for all users, an upvote button is available for users to encourage the developers to address the issue outlined in the report.
 Finally, underneath all the bug report information is the comment section for the bug report, where users can comment on and provide feedback on bugs.
 
 ## 2.2 User Classes
@@ -126,7 +119,7 @@ Users who have an account have the following functionalities:
 - Delete account
 Meanwhile, developers, who are users that are part of a project, in addition to the above functionalities, have the following functionalities for projects they are part of:
 - Assign and un-assign developers to work on bugs
-- Assign priority level, severity level, and status to bugs
+- Assign priority level, severity level, and statuses to bugs
 - Remove themselves from projects
 
 ## 2.3 Data Handling
