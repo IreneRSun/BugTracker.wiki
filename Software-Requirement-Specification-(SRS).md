@@ -134,13 +134,13 @@ Assuming good internet connection, any action that requires database updates sho
 As there are only 7000 users, MySQL should not have major performance issues so data normalization to reduce redundancy is sufficient.
 
 ## 2.5 Regulatory and Compliance Needs
-Any user data is used solely for the functionalities described above and will not be disclosed to third-parties beyond necessity. 
+The application needs to make sure user data is protected and not misused.
+To this end, any user data is used solely for the functionalities described above and will not be disclosed to third-parties beyond necessity. 
 Auth0 stores your email and profile data for authorization and authentication, as well as your log data to ensure application functionality, which Bug Tracker admins can access through Bug Tracker's Auth0 dashboard.
-Otherwise, within the web application, other users can see the information available on your Bug Tracker profile page.
-We are not responsible for inappropriate usernames or profile photos and any consequences they may incur.
+Otherwise, within the web application, other users can see the information users have posted.
+We are not responsible for inappropriate usernames, profile photos, or comments and any consequences they may incur.
 
 # 3. External Interface Requirements
-
 
 ## 3.1 User Interfaces
 
@@ -167,16 +167,13 @@ Internet is required, for browser connection, API calls, and database connection
 | MySQL database | Storing user, project, and bug report information |
 | Auth0 API | Authentication and authorization for login and registration |
 | Google Fonts API | Website fonts |
-| Dicebear API | Website icons and project avatars |
+| DiceBear API | Website icons and project avatars |
 | Material Symbols and Icons - Google Fonts API | Website Icons |
 | Font Awesome Icons v4.7 | Website icons |
 | Select2 CDN (content delivery network) | Select2 Dropdowns |
-| ASP.NET Core MVC Template | Template for bug tracker program |
-| C# Language | Connecting various other software interfaces and implementing bug tracker functionalities |
-| HTML Language | Creating web pages |
-| CSS | Website design |
-| JavaScript | Controlling logic of web pages |
-| Browser that supports HTML, CSS, and JavaScript | Host bug tracking program |
+| ASP.NET Core 6.0 MVC Template | Template for bug tracker program |
+| C# 10.0 | Connecting various other software interfaces and implementing bug tracker functionalities |
+| Browser that supports ASP.NET Core 6.0 and softwares listed above | Host bug tracking program |
 
 # 4. Non-Functional Requirements
 
@@ -186,21 +183,31 @@ For more information, refer to the following: https://auth0.com/security.
 Users should not share sensitive information on public forums, such as comment sections under bug reports, as such information will not be protected.
 
 ## 4.2 Capacity
-Currently, this product uses a MySQL database for storing data under the assumption of less than 1 million users.
-However, to scale for increasing volume demands, moving to a NoSQL database is recommended.
+Under the current plan, Auth0 imposes a limit of 7000 users.
+However, should this change, and a larger database is required, moving to a NoSQL cloud-based database is recommended to scale for increasing volume demands.
 
 ## 4.3 Compatibility
-Detail the minimum hardware requirements for your software, such as support for operating systems and their versions. 
+Since the Bug Tracker uses the ASP.NET Core 6.0 framework, its hardware requirements match accordingly, though you only need a supported browser to access the website.
+To run Bug Tracker, the following operating systems are supported:
+| Operating System | Version |
+| --- | --- |
+| Linux | Arm32, Arm32 Alpine, Arm64, Arm64 Alpine, x64, x64 Alpine |
+| macOS | Arm64, x64 |
+| Windows | Arm64, x64, x84 |
 
 ## 4.4 Reliability and Availability
-Detail how often you expect users to be using your software and what the critical failure time is under normal usage. 
+We expect the typical user (non-developer) to access the Bug Tracker website moderately. This is under the assumption that regular users generally will not find themselves experiencing a multitude of bugs within a short timeframe. 
+Meanwhile, we expect much more frequent day to day use for the average developer, since they will be working on projects and checking for bug reports frequently.
+The availability of the Bug Tracker website depends on multiple factors such as the operations of the server, the database, and the APIs this software uses.
+Assuming these are up and running, the Bug Tracker should not have an issue running as normal.
 
-## 4.5 Scalability
-When expanding to, switching to a cloud based 
-Detail the highest workloads under which your system will still perform as expected. 
+### 4.5 Scalability
+Given the use of a normalized MySQL database, performance is not a cause for concern assuming a small-medium database.
+To scale for a larger database requirement, switch to a cloud-based database designed to handle a higher volume of data.
 
 ## 4.6 Maintainability
-Detail how your application should use continuous integration so you can quickly deploy features and bug fixes. 
+This software's code is available on GitHub, which provides features for handling continuous integration, thereby allowing for new features and bug fixes to be quickly deployed.
+Additionally, since this software is built using the ASP.NET Core 6.0 framework, it is highly maintainable.
 
 ## 4.7 Usability
 The bug tracking website and its features are accessible to anyone with internet and a supported browser.
@@ -214,3 +221,6 @@ Source: https://asana.com/resources/software-requirement-document-template
 
 - Name: A Guide to the Entity Relationship Diagram (ERD)  
 Source: https://www.databasestar.com/entity-relationship-diagram/  
+
+- Name: Download .NET 6.0
+Source: https://dotnet.microsoft.com/en-us/download/dotnet/6.0
