@@ -222,5 +222,5 @@ Source: https://asana.com/resources/software-requirement-document-template
 - Name: A Guide to the Entity Relationship Diagram (ERD)  
 Source: https://www.databasestar.com/entity-relationship-diagram/  
 
-- Name: Download .NET 6.0
+- Name: Download .NET 6.0  
 Source: https://dotnet.microsoft.com/en-us/download/dotnet/6.0
