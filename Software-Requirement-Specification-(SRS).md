@@ -145,37 +145,38 @@ We are not responsible for inappropriate usernames or profile photos and any con
 ## 3.1 User Interfaces
 
 ### Content Presentation
-Content is presented using a web application template from ASP.NET.
+Content is presented as a web page built off an ASP.NET Core 6.0 web application template.
 
 ### Application Navigation
-Navigation bars are present for navigating between pages.
+Navigation bars are present at the top of website pages for navigating between pages.
 
 ### User Assistance
 Users can find developer contact information on the Contact page of the Bug Tracker website.
 Users can also use the website itself to report bugs by making a bug report on the Bug Tracker project.
 
 ## 3.2 Hardware Interfaces
-Supported Device Types
-- Desktop
-- Mobile
+### Supported Device Types
+Any device with a supported browser should be able to access the website.
 
-Communication Protocols
-- Internet, for browser connection, API calls, and database connection
+### Communication Protocols
+Internet is required, for browser connection, API calls, and database connection.
 
 ## 3.3 Software Interfaces
 | Software Used | Usage |
 | --- | --- |
 | MySQL database | Storing user, project, and bug report information |
 | Auth0 API | Authentication and authorization for login and registration |
-| ASP.NET MVC Template | Template for bug tracker program |
+| Google Fonts API | Website fonts |
+| Dicebear API | Website icons and project avatars |
+| Material Symbols and Icons - Google Fonts API | Website Icons |
+| Font Awesome Icons v4.7 | Website icons |
+| Select2 CDN (content delivery network) | Select2 Dropdowns |
+| ASP.NET Core MVC Template | Template for bug tracker program |
 | C# Language | Connecting various other software interfaces and implementing bug tracker functionalities |
 | HTML Language | Creating web pages |
 | CSS | Website design |
 | JavaScript | Controlling logic of web pages |
 | Browser that supports HTML, CSS, and JavaScript | Host bug tracking program |
-
-## 3.4 Communications Interfaces
-N/A
 
 # 4. Non-Functional Requirements
 
@@ -195,13 +196,14 @@ Detail the minimum hardware requirements for your software, such as support for 
 Detail how often you expect users to be using your software and what the critical failure time is under normal usage. 
 
 ## 4.5 Scalability
+When expanding to, switching to a cloud based 
 Detail the highest workloads under which your system will still perform as expected. 
 
 ## 4.6 Maintainability
 Detail how your application should use continuous integration so you can quickly deploy features and bug fixes. 
 
 ## 4.7 Usability
-The bug tracking website and its features is accessible to anyone that creates an account and has access to internet.
+The bug tracking website and its features are accessible to anyone with internet and a supported browser.
 
 # 5. Accreditations
 The following cited resources were referenced for the making of this document.  
