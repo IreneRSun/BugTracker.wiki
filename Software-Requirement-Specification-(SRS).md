@@ -201,7 +201,7 @@ Meanwhile, we expect much more frequent day to day use for the average developer
 The availability of the Bug Tracker website depends on multiple factors such as the operations of the server, the database, and the APIs this software uses.
 Assuming these are up and running, the Bug Tracker should not have an issue running as normal.
 
-### 4.5 Scalability
+## 4.5 Scalability
 Given the use of a normalized MySQL database, performance is not a cause for concern assuming a small-medium database.
 To scale for a larger database requirement, switch to a cloud-based database designed to handle a higher volume of data.
 
