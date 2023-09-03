@@ -184,7 +184,7 @@ Users should not share sensitive information on public forums, such as comment s
 
 ## 4.2 Capacity
 Under the current plan, Auth0 imposes a limit of 7000 users.
-However, should this change, and a larger database is required, moving to a NoSQL cloud-based database is recommended to scale for increasing volume demands.
+However, should this change, and a larger database with faster queries is required, moving to a NoSQL cloud-based database is recommended to scale for increasing volume demands.
 
 ## 4.3 Compatibility
 Since the Bug Tracker uses the ASP.NET Core 6.0 framework, its hardware requirements match accordingly, though you only need a supported browser to access the website.
@@ -203,7 +203,7 @@ Assuming these are up and running, the Bug Tracker should not have an issue runn
 
 ## 4.5 Scalability
 Given the use of a normalized MySQL database, performance is not a cause for concern assuming a small-medium database.
-To scale for a larger database requirement, switch to a cloud-based database designed to handle a higher volume of data.
+To scale for a larger database requirement, switching to a cloud-based database designed to handle a higher volume of data is recommended.
 
 ## 4.6 Maintainability
 This software's code is available on GitHub, which provides features for handling continuous integration, thereby allowing for new features and bug fixes to be quickly deployed.
