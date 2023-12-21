@@ -10,13 +10,13 @@ For large pieces of code, no developer can guarantee that the code will work exa
 And often even with comprehensive test cases, errors that need to be fixed arise.
 This is where a bug tracker is helpful.
 A bug tracker is a program where users can report and keep track of bugs.
-It manages bug fixing tasks and offers a streamlined process to provide and address software feedback.
+It manages bug-fixing tasks and offers a streamlined process to provide and address software feedback.
 
 ## 1.3 Project Scope
 
 This project aims to make developing quality software easier for software teams with a user-friendly application that tracks bugs and their status.
 It will help developers assign error-fixing tasks and track their progress, 
-which is particularly useful in teams as coordination is vital to develop a quality product efficiently.
+which is particularly useful in teams as coordination is vital to developing a quality product efficiently.
 
 ### Scope Inclusions
 
@@ -37,12 +37,11 @@ which is particularly useful in teams as coordination is vital to develop a qual
 
 #### Timeline
 
-The first release of this project is expected to be completed within 4 months starting from May 2023. 
-Additional 
+The source code for the first release of this project is expected to be completed within 4 months starting from May 2023. 
 
 #### Technology Stack
 
-The project will be developed using ASP.NET Core framework.
+The project will be developed using the ASP.NET Core framework.
 
 Backend
 - C#
@@ -56,7 +55,7 @@ Database
 - MySQL
 
 ### Assumptions
-- Clients have the necessary hardware for deployment of the app
+- Clients have the necessary hardware for the deployment of the app
 - All required third-party APIs will be available and registered for as necessary
 
 ### Risks
@@ -64,7 +63,7 @@ Database
 
 ## 1.4 Intended Audience and Use
 For software developers, particularly teams of developers, this program is intended for tracking bugs and project targets when developing software.
-While for regular users, this program is designed for reporting bugs they have experienced while using software.
+Whereas for regular users, this program is designed for reporting bugs they have experienced while using software.
 
 # 2. Functional Requirements
 
@@ -75,7 +74,7 @@ This navigation bar is located at the top of all pages where the user is not sig
 It provides navigation to the following pages: Home, About, Privacy, Contact, and Login.
 
 ### Home Page
-This it the first page the user sees when opening the web application and it welcomes the user and introduces the Bug Tracker to users.
+This is the first page the user sees when opening the web application and it welcomes the user and introduces the Bug Tracker to users.
 
 ### About Page
 The About page further provides project details.
@@ -88,11 +87,11 @@ The contact page contains the contact information of the project developer(s), s
 
 ### Login Page
 The login page integrates the Auth0 API, which boasts suspicious IP throttling and brute-force protection, for authentication and authorization.
-The user can login with their unique username and password, their Google account.
+The user can log in with their unique username and password, their Google account.
 If the user does not have a registered account, the user can select to sign up.
 
 ### Signed Out Page
-After the user signs out of or deletes their account, they are directed to this page, which displays a message confirming their sign out or account deletion.
+After the user signs out of or deletes their account, they are directed to this page, which displays a message confirming their sign-out or account deletion.
 
 ### Navigation Bar (When Signed In)
 This navigation bar is located at the top of every page while the user is signed in.
@@ -102,7 +101,7 @@ It provides navigation to the following pages: My Dashboard, My Profile, My Task
 The first page the user sees after login welcomes the user, displaying the user's profile photo and username.
 Beneath the welcome message, projects that the user is a part of are displayed, and clicking on a project directs the user to the corresponding project's dashboard.
 If the user is not part of any projects, then under the projects section is the message "No projects available. Join a project or create one.".
-The search bar at the top of the page allows user to search for projects.
+The search bar at the top of the page allows users to search for projects.
 To the left of the search bar, there is a "Create Project" button, which when clicked brings up a form to create a new project.
 
 ### My Profile Page
@@ -133,11 +132,11 @@ The popup form that shows when the user clicks on the "Report a Bug" button has 
 - Software Version: This field is for the software version of the project the user was using when they experienced the bug. This is a required field.  
 - Device: This field is for the device the user experienced the bug on. It is not a required field.  
 - OS: This field is for the operating system the user experienced the bug on. This is a required field.  
-- Details: This field is for details that about the bug. This is a required field.  
+- Details: This field is for details about the bug. This is a required field.  
 
 ### Project Bug Reports Page
 This page displays all the bug reports of the project.
-At the top right, there are three dropdown lists, one to choose the filter type, one to choose the sort type and one to choose the sort order.
+At the top right, there are three dropdown lists, one to choose the filter type, one to choose the sort type, and one to choose the sort order.
 You can filter reports by their progress status.
 And there are four sort types to choose from: sorting by date, priority, severity, or the number of upvotes; you can choose whether to sort them in ascending or descending order.
 By default, bugs are sorted by date in descending order(most recent first).
@@ -147,9 +146,9 @@ Clicking on a bug report directs the user to the bug report.
 This page displays the report given of a bug, as well as other information corresponding to the bug.
 The other information includes the date the bug report was given, who the bug is assigned to, the bug's statuses, and such.
 Developers of the project can assign a severity, a priority, a status, a help wanted tag, and developers to the bug.
-If the severity and priority of a bug is unassigned, then they are displayed as "None" or a blank select until a developer assigns a severity or priority, respectively.
+If the severity and priority of a bug are unassigned, then they are displayed as "None" or a blank select until a developer assigns a severity or priority, respectively.
 For priority and severity, there are three options: low, medium, and high.
-With regards to the status of a bug, the default status is "NEW" after it's been reported, unless a developer updates it.
+With regards to the status of a bug, the default status is "NEW" after it's been reported unless a developer updates it.
 Developers can also assign developers to work on the bug by searching for developers and selecting the developer they want to assign. Note that developers that are registered as busy will not appear.
 To un-assign developers, developers can click on the remove icon beside the corresponding developer under "Assignees".
 Meanwhile, for all users, an upvote button is available for users to encourage the developers to address the issue outlined in the report.
@@ -182,8 +181,8 @@ User account data is handled by the Auth0 service, while other data is stored in
 
 ## 2.5 Regulatory and Compliance Needs
 The application needs to make sure user data is protected and not misused.
-To this end, any user data is used solely for the functionalities described above and will not be disclosed to third-parties beyond necessity. 
-Auth0 stores your email and profile data for authorization and authentication, as well as your log data to ensure application functionality, which Bug Tracker admins can access through theirBug Tracker's Auth0 dashboard.
+To this end, any user data is used solely for the functionalities described above and will not be disclosed to third parties beyond necessity. 
+Auth0 stores your email and profile data for authorization and authentication, as well as your log data to ensure application functionality, which Bug Tracker admins can access through their Bug Tracker's Auth0 dashboard.
 Otherwise, within the web application, other users can see the information users have posted.
 We are not responsible for inappropriate usernames, profile photos, or comments and any consequences they may incur.
 
@@ -231,7 +230,7 @@ The app settings of the source code should be properly configured to connect to 
 # 4. Non-Functional Requirements
 
 ## 4.1 Security
-Sensitive information from sign in is handled by Auth0.
+Sensitive information from sign-in is handled by Auth0.
 For more information, refer to the following: https://auth0.com/security.
 Users should not share sensitive information on public forums, such as comment sections under bug reports, as such information will not be protected.
 
@@ -249,7 +248,7 @@ This software's code is available on GitHub, which provides features for handlin
 Additionally, since this software is going to be built using the ASP.NET Core 6.0 framework and employs various techniques such as dependency injection, it will be highly maintainable.
 
 ## 4.5 Usability
-The bug tracking website and its features will be accessible to anyone with internet and a supported browser. The interface for the website must have an intuitive and easy to understand format.
+The bug tracking website and its features will be accessible to anyone with internet and a supported browser. The interface for the website must have an intuitive and easy-to-understand format.
 
 # 5. Accreditations
 
