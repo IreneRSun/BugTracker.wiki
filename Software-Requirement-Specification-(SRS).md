@@ -1,9 +1,11 @@
 # 1. Introduction
 
 ## 1.1 Purpose
+
 The purpose of this document is to outline the creation of a bug tracker, which is a program that keeps track of software errors.
 
 ## 1.2 Product Value
+
 For large pieces of code, no developer can guarantee that the code will work exactly as intended for every user, in every case, without testing.
 And often even with comprehensive test cases, errors that need to be fixed arise.
 This is where a bug tracker is helpful.
@@ -11,9 +13,54 @@ A bug tracker is a program where users can report and keep track of bugs.
 It manages bug fixing tasks and offers a streamlined process to provide and address software feedback.
 
 ## 1.3 Project Scope
+
 This project aims to make developing quality software easier for software teams with a user-friendly application that tracks bugs and their status.
 It will help developers assign error-fixing tasks and track their progress, 
 which is particularly useful in teams as coordination is vital to develop a quality product efficiently.
+
+### Scope Inclusions
+
+#### User Authentication and Access Control
+- A secure login functionality integrating Auth0 will be implemented
+- Developers can manage their projects and their corresponding bugs
+- Users can view project information, report bugs, and track project/bug progress
+
+#### Project and Bug Report Management
+- A centralized database is used to store the relational data of project and bug report
+- CRUD operations are enabled for users to update the project and bug report data when they have the necessary permissions
+
+#### Tasks Management
+- Developers can assign and unassign tasks to team members
+- Developers can update the progress of tasks
+
+### Constraints
+
+#### Timeline
+
+The first release of this project is expected to be completed within 4 months starting from May 2023. 
+Additional 
+
+#### Technology Stack
+
+The project will be developed using ASP.NET Core framework.
+
+Backend
+- C#
+
+Frontend
+- HTML
+- CSS
+- JavaScript
+
+Database
+- MySQL
+
+### Assumptions
+- Clients have the necessary hardware for deployment of the app
+- All required third-party APIs will be available and registered for as necessary
+
+### Risks
+- There may be potential delays due to unforeseen technical difficulties
 
 ## 1.4 Intended Audience and Use
 For software developers, particularly teams of developers, this program is intended for tracking bugs and project targets when developing software.
@@ -62,6 +109,7 @@ To the left of the search bar, there is a "Create Project" button, which when cl
 This page displays the user's profile information, which includes the user's username, email, and profile photo.
 Clicking on the username allows you to enter a new username, and clicking on "Browse" allows you to upload a new photo to change your profile photo to.
 When uploading a new photo, a preview of the new profile image is provided.
+Users can also change their status to "Busy", which will prevent them from being assigned to any tasks.
 After editing your profile information, clicking the "Save" button changes your profile information or notifies you of any issues with your changes.
 There is also a "Delete Account" button, which when clicked on asks you to confirm the deletion before deleting your account.
 
@@ -77,15 +125,15 @@ Clicking on this button displays a pop-up form where the user can fill out the d
 To see the project's bug reports, click on "See Bug Reports" to be directed to the project's bug reports page.
 If the user is a developer, clicking the "Delete Project" button at the bottom of the page will delete the project from the developer's account.
 If the user is the only developer of the project, clicking on the delete button deletes the entire project.
-Else, the developer is simply removed from the project, though their contributions remain.
+Else, the developer is simply removed from the project.
 
 ### Bug Report Dialog Fields
 The popup form that shows when the user clicks on the "Report a Bug" button has the following input fields:  
-Summary: This field is for a summary of the bug. This is a required field.  
-Software Version: This field is for the software version of the project the user was using when they experienced the bug. This is a required field.  
-Device: This field is for the device the user experienced the bug on. It is not a required field.  
-OS: This field is for the operating system the user experienced the bug on. This is a required field.  
-Details: This field is for details that about the bug. This is a required field.  
+- Summary: This field is for a summary of the bug. This is a required field.  
+- Software Version: This field is for the software version of the project the user was using when they experienced the bug. This is a required field.  
+- Device: This field is for the device the user experienced the bug on. It is not a required field.  
+- OS: This field is for the operating system the user experienced the bug on. This is a required field.  
+- Details: This field is for details that about the bug. This is a required field.  
 
 ### Project Bug Reports Page
 This page displays all the bug reports of the project.
@@ -102,14 +150,14 @@ Developers of the project can assign a severity, a priority, a status, a help wa
 If the severity and priority of a bug is unassigned, then they are displayed as "None" or a blank select until a developer assigns a severity or priority, respectively.
 For priority and severity, there are three options: low, medium, and high.
 With regards to the status of a bug, the default status is "NEW" after it's been reported, unless a developer updates it.
-Developers can also assign developers to work on the bug by searching for developers and selecting the developer they want to assign.
+Developers can also assign developers to work on the bug by searching for developers and selecting the developer they want to assign. Note that developers that are registered as busy will not appear.
 To un-assign developers, developers can click on the remove icon beside the corresponding developer under "Assignees".
 Meanwhile, for all users, an upvote button is available for users to encourage the developers to address the issue outlined in the report.
 And finally, underneath all the bug report information is the comment section for the bug report, where users can comment on and provide feedback on bugs.
 
 ## 2.2 User Classes
 Users who visit the bug tracker website are able to check out the bug tracker's information and register an account with the site.
-Users who have an account have the following functionalities:
+Users who have an account have access to the following functionalities:
 - Search for a project
 - View project dashboard
 - Create a project (this makes them a developer for said project)
@@ -129,14 +177,13 @@ User account data is handled by the Auth0 service, while other data is stored in
 ![Bug Tracker ER model](https://github.com/IreneRSun/BugTracker/assets/93227340/9a5653b2-5e69-4ead-91fc-de5b0539959e)
 
 ## 2.4 Performance Requirements
-The free plan of the Auth0 service only offers storage for 7000 users, so this project assumes that there will be no more than 7000 users using the app.
-Assuming good internet connection, any action that requires database updates should not take more than 5 seconds. 
-As there are only 7000 users, MySQL should not have major performance issues so data normalization to reduce redundancy is sufficient.
+1. Under normal load conditions, the system should exhibit responsive behavior; users should experience minimal delay when interacting with the software. Any user interaction should take no more than 5 seconds under such conditions.
+2. The system should support concurrent users without a significant degradation in response time.
 
 ## 2.5 Regulatory and Compliance Needs
 The application needs to make sure user data is protected and not misused.
 To this end, any user data is used solely for the functionalities described above and will not be disclosed to third-parties beyond necessity. 
-Auth0 stores your email and profile data for authorization and authentication, as well as your log data to ensure application functionality, which Bug Tracker admins can access through Bug Tracker's Auth0 dashboard.
+Auth0 stores your email and profile data for authorization and authentication, as well as your log data to ensure application functionality, which Bug Tracker admins can access through theirBug Tracker's Auth0 dashboard.
 Otherwise, within the web application, other users can see the information users have posted.
 We are not responsible for inappropriate usernames, profile photos, or comments and any consequences they may incur.
 
@@ -155,11 +202,18 @@ Users can find developer contact information on the Contact page of the Bug Trac
 Users can also use the website itself to report bugs by making a bug report on the Bug Tracker project.
 
 ## 3.2 Hardware Interfaces
+
 ### Supported Device Types
-Any device with a supported browser should be able to access the website.
+
+To deploy the app, the following device types are supported:
+- Linux
+- Window
+
+For users, any device with a supported browser should be able to access the website after it is deployed.
 
 ### Communication Protocols
-Internet is required, for browser connection, API calls, and database connection.
+Internet is required, for browser connection, API calls, and database connection. 
+The app settings of the source code should be properly configured to connect to the relevant database.
 
 ## 3.3 Software Interfaces
 | Software Used | Usage |
@@ -173,7 +227,6 @@ Internet is required, for browser connection, API calls, and database connection
 | Select2 CDN (content delivery network) | Select2 Dropdowns |
 | ASP.NET Core 6.0 MVC Template | Template for bug tracker program |
 | C# 10.0 | Connecting various other software interfaces and implementing bug tracker functionalities |
-| Browser that supports ASP.NET Core 6.0 and softwares listed above | Host bug tracking program |
 
 # 4. Non-Functional Requirements
 
@@ -183,36 +236,23 @@ For more information, refer to the following: https://auth0.com/security.
 Users should not share sensitive information on public forums, such as comment sections under bug reports, as such information will not be protected.
 
 ## 4.2 Capacity
-Under the current plan, Auth0 imposes a limit of 7000 users.
-However, should this change, and a larger database with faster queries is required, moving to a NoSQL cloud-based database is recommended to scale for increasing volume demands.
+The number of users the bug tracking website can support depends on Auth0. Auth0 offers paid and free plans, and clients should update their plan as necessary to match user requirements. 
+Meanwhile, the capacity of the MySQL database, for the most part, depends on the device the database is hosted. 
+Should a larger database with faster queries be required, moving to a NoSQL cloud-based database is recommended to scale for increasing volume demands.
 
-## 4.3 Compatibility
-Since the Bug Tracker uses the ASP.NET Core 6.0 framework, its hardware requirements match accordingly, though you only need a supported browser to access the website.
-To run Bug Tracker, the following operating systems are supported:
-| Operating System | Version |
-| --- | --- |
-| Linux | Arm32, Arm32 Alpine, Arm64, Arm64 Alpine, x64, x64 Alpine |
-| macOS | Arm64, x64 |
-| Windows | Arm64, x64, x84 |
-
-## 4.4 Reliability and Availability
-We expect the typical user (non-developer) to access the Bug Tracker website moderately. This is under the assumption that regular users generally will not find themselves experiencing a multitude of bugs within a short timeframe. 
-Meanwhile, we expect much more frequent day to day use for the average developer, since they will be working on projects and checking for bug reports frequently.
-The availability of the Bug Tracker website depends on multiple factors such as the operations of the server, the database, and the APIs this software uses.
-Assuming these are up and running, the Bug Tracker should not have an issue running as normal.
-
-## 4.5 Scalability
+## 4.3 Scalability
 Given the use of a normalized MySQL database, performance is not a cause for concern assuming a small-medium database.
-To scale for a larger database requirement, switching to a cloud-based database designed to handle a higher volume of data is recommended.
+If a larger database is required, switching to a cloud-based database designed to handle a higher volume of data is recommended.
 
-## 4.6 Maintainability
+## 4.4 Maintainability
 This software's code is available on GitHub, which provides features for handling continuous integration, thereby allowing for new features and bug fixes to be quickly deployed.
-Additionally, since this software is built using the ASP.NET Core 6.0 framework, it is highly maintainable.
+Additionally, since this software is going to be built using the ASP.NET Core 6.0 framework and employs various techniques such as dependency injection, it will be highly maintainable.
 
-## 4.7 Usability
-The bug tracking website and its features are accessible to anyone with internet and a supported browser.
+## 4.5 Usability
+The bug tracking website and its features will be accessible to anyone with internet and a supported browser. The interface for the website must have an intuitive and easy to understand format.
 
 # 5. Accreditations
+
 The following cited resources were referenced for the making of this document.  
 
 - Name: How to write a software requirement document (with template)  
