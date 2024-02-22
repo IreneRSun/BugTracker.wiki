@@ -1,7 +1,5 @@
 # Welcome to the BugTracker wiki!
 
-Test out our bug tracker at [our demo website](https://bugtracker20231221210849.azurewebsites.net/).
-
 ## BugTracker Demo
 
 ### Home
